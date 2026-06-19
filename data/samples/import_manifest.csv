@@ -1,0 +1,4 @@
+import_id,source_file_name,source_file_sha256,parser_name,parser_version,source_report_type,status,rows_parsed,rows_written,date_received,date_reported,account_number,uploaded_by,processed_at,warnings_json,errors_json
+imp_dc_base,stg_disturbed_core_samples__baseline.csv,2ec676fffefce5b1166bf9c33f3131041a9ab7c6643231bc7439a0cfed02b93f,agvise_disturbed_core,0.1.0,DISTURBED_CORE,ok,20,20,2026-03-23,2026-04-02,VCH-001,seed,2026-04-02T10:00:00,[],[]
+imp_dc_trt,stg_disturbed_core_samples__treated.csv,8f9abd333f369d252095a7463feee6fcd048eb8e71b24a80eafd895f6313cbe5,agvise_disturbed_core,0.1.0,DISTURBED_CORE,ok,20,20,2026-03-23,2026-04-02,VCH-001,seed,2026-04-02T10:00:00,[],[]
+imp_bd,stg_bulk_density_samples.csv,7506e612cde80f6fdcb0641150cdef109047ee6fb6ababcd46db4a4348cf8417,agvise_bulk_density,0.1.0,BULK_DENSITY,ok,12,12,2026-03-23,2026-04-02,VCH-001,seed,2026-04-02T10:00:00,[],[]

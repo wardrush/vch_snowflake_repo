@@ -1,0 +1,2 @@
+import_id,source_row_number,source_file_sha256,raw_field_id,normalized_guess,match_score,candidates_json,review_status,reviewer_note
+imp_dc_base,99,2ec676fffefce5b1166bf9c33f3131041a9ab7c6643231bc7439a0cfed02b93f,S12 T145 R58 (??),12-145N-58W,0.72,"[""12-145N-58W"", ""13-145N-58W""]",pending,

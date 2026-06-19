@@ -1,0 +1,10 @@
+# Conda environment for the Streamlit-in-Snowflake app.
+# Packages must come from the Snowflake Anaconda channel.
+name: sf_env
+channels:
+  - snowflake
+dependencies:
+  - streamlit
+  - pandas
+  - openpyxl
+  - snowflake-snowpark-python
